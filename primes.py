@@ -10,8 +10,7 @@ def is_prime(n):
     return True
 
 
-n = 10
-
+n = 20
 for num in range(n):
     if is_prime(num):
         print(num)
